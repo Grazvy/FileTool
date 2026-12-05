@@ -58,6 +58,7 @@ This file covers how FileTool behaves, how it's built and how it's verified. The
 | `src/shared/` | types, crop math (fractions → pixels, ≥ 1 px), filename rules |
 | `src/renderer/src/state/` | session snapshots and the undo/redo history (pure, unit-tested) |
 | `src/renderer/src/components/` | UI: page cards, crop frame, modal, output bar |
+| `build/icon.svg` | app icon source; `npm run icon` renders it to `build/icon.png`, which electron-builder turns into `icon.icns` |
 | `scripts/copy-pdfjs-assets.mjs` | copies pdf.js fonts, CMaps and wasm locally, so previews work offline |
 
 ## Privacy measures

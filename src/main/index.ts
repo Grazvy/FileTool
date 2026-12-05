@@ -137,6 +137,8 @@ if (process.argv.includes('--smoke')) {
 
   app.whenReady().then(() => {
     if (HIDDEN) app.dock?.hide()
+    // Packaged builds get the icon from the bundle; in dev, Electron's default would show.
+    else if (DEV_URL) app.dock?.setIcon(join(__dirname, '../../build/icon.png'))
     serveRenderer()
     blockNetwork()
     buildMenu()

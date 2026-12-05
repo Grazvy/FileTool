@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7A6B"/>
+      <stop offset="1" stop-color="#D11F4F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.15" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)"><rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/></g>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#glow)"/>
+  <g filter="url(#soft)">
+    <rect x="322" y="262" width="340" height="460" rx="34" fill="#FFFFFF" opacity="0.5" transform="translate(-34 8) rotate(-13 492 492)"/>
+    <rect x="322" y="262" width="340" height="460" rx="34" fill="#FFFFFF" opacity="0.75" transform="translate(26 -6) rotate(8 492 492)"/>
+    <rect x="322" y="262" width="340" height="460" rx="34" fill="#FFFFFF"/>
+  </g>
+  <g fill="#F4B7BC">
+    <rect x="372" y="330" width="240" height="26" rx="13"/>
+    <rect x="372" y="388" width="200" height="26" rx="13"/>
+    <rect x="372" y="446" width="230" height="26" rx="13"/>
+    <rect x="372" y="504" width="150" height="26" rx="13"/>
+  </g>
+  <circle cx="704" cy="704" r="128" fill="#FFFFFF" filter="url(#soft)"/>
+  <!-- convert: two arrows circling (centre 704,704, r 60); 120° arcs, heads follow the arc tangent -->
+  <g fill="none" stroke="#D11F4F" stroke-width="26" stroke-linecap="butt">
+    <path d="M644.2 698.8 A60 60 0 0 1 738.4 654.9"/>
+    <path d="M763.8 709.2 A60 60 0 0 1 669.6 753.1"/>
+  </g>
+  <g fill="#D11F4F" stroke="#D11F4F" stroke-width="8" stroke-linejoin="round">
+    <path d="M759.1 625.4 L771.2 677.8 L717.8 684.3 Z"/>
+    <path d="M648.9 782.6 L636.8 730.2 L690.2 723.7 Z"/>
+  </g>
+</svg>

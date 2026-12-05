@@ -10,6 +10,7 @@ asarUnpack:
   - node_modules/sharp/**/*
   - node_modules/@img/**/*
 mac:
+  icon: build/icon.png
   category: public.app-category.productivity
   target:
     - dir

@@ -12,6 +12,7 @@
     "prebuild": "node scripts/copy-pdfjs-assets.mjs",
     "build": "electron-vite build",
     "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json && tsc --noEmit -p tsconfig.test.json",
+    "icon": "node scripts/make-icon.mjs",
     "test": "vitest run",
     "test:e2e": "npm run build && playwright test",
     "dist": "npm run build && electron-builder --mac --dir",
