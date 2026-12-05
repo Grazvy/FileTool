@@ -1,0 +1,17 @@
+appId: local.filetool.app
+productName: FileTool
+directories:
+  output: release
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+asarUnpack:
+  - node_modules/sharp/**/*
+  - node_modules/@img/**/*
+mac:
+  category: public.app-category.productivity
+  target:
+    - dir
+    - dmg
+  identity: null
